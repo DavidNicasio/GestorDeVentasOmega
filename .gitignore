@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+Respaldos_Farmacia/
+dist/
+build/
+*.spec
